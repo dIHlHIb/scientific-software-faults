@@ -1,0 +1,13 @@
+units lj
+region b prism 0 10 0 10 0 10 3 0 4.5 units box
+create_box 1 b
+create_atoms 1 random 60 4711 NULL
+mass 1 1.0
+pair_style soft 2.5
+pair_coeff 1 1 10.0
+neigh_modify every 1 delay 0 check no
+fix d all deform 1 yz delta 1.0 remap x flip ${f} units box
+thermo_style custom step xy xz yz pe
+run 10
+unfix d
+run 0

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use these reports, please cite them."
+title: "Eight reproducible faults in scientific software"
+version: "1.0.0"
+date-released: "2026-12-25"
+authors:
+  - name: "dIHlHIb"
+license: CC-BY-4.0
